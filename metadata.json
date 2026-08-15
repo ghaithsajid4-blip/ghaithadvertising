@@ -1,0 +1,6 @@
+{
+  "name": "Meta Business Portfolio & Ads Manager",
+  "description": "منصة احترافية متكاملة لإدارة صفحات وحملات فيسبوك وإنستغرام والتقارير المباشرة بمساعد الذكاء الاصطناعي والربط المباشر مع Meta API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
